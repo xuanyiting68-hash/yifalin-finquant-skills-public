@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finquant-common"
+version = "0.1.0"
+description = "FinQuant Skills shared kernel: instrument model and market calendars (stdlib only)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "FinQuant Skills contributors" }]
+# 零第三方强依赖：finquant_common 仅使用标准库
+dependencies = []
+
+[project.optional-dependencies]
+# 仅供 CI / 本地测试；不进入运行时依赖
+test = ["pytest", "numpy", "pandas"]
+
+[tool.setuptools]
+# 只分发 finquant_common；skills/ 与 common/ 垫片是 repo 内容，不进 pip 包
+packages = ["finquant_common"]

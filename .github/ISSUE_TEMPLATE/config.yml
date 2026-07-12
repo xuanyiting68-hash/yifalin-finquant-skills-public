@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/xuanyiting68-hash/finquant-skills/security/advisories/new
+    about: Please report vulnerabilities privately. Do not put exploit details, secrets, or private data in a public issue. See SECURITY.md.
+  - name: Bug report
+    url: https://github.com/xuanyiting68-hash/finquant-skills/issues/new?template=bug_report.md
+    about: Report a defect in code, tests, or docs.
+  - name: Feature request
+    url: https://github.com/xuanyiting68-hash/finquant-skills/issues/new?template=feature_request.md
+    about: Propose a new capability or improvement.
+  - name: Documentation issue
+    url: https://github.com/xuanyiting68-hash/finquant-skills/issues/new?template=documentation.md
+    about: Report an error or gap in the documentation.
